@@ -1,0 +1,22 @@
+{
+    "font": "Montserrat ExtraBold",
+    "font_size": 90,
+
+    "primary_color": "&H00FFFFFF",
+    "highlight_color": "&H0000FFFF",
+
+    "outline_color": "&H000000",
+
+    "outline": 4,
+    "shadow": 0,
+
+    "margin_bottom": 250,
+
+    "alignment": 2,
+
+    "max_words": 3,
+
+    "highlight": true,
+
+    "uppercase": true
+}

@@ -1,0 +1,24 @@
+application:
+  name: ClipForge AI Factory
+  version: 0.2
+  poll_interval: 60
+
+database:
+  type: sqlite
+  file: database/clipforge.db
+
+storage:
+  projects: projects
+  temp: temp
+  logs: logs
+
+google:
+  sheet_id: ""
+  drive_folder_id: ""
+
+ai:
+  provider: openai
+  model: gpt-5.5
+
+render:
+  resolution: 1080x1920

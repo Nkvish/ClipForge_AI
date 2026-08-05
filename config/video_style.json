@@ -1,0 +1,21 @@
+{
+    "aspect_ratio":"9:16",
+
+    "target_width":1080,
+    "target_height":1920,
+
+    "background_blur":true,
+
+    "zoom_enabled":true,
+    "zoom_amount":1.12,
+
+    "progress_bar":true,
+
+    "logo":false,
+
+    "music":false,
+
+    "cta":false,
+
+    "watermark":"ClipForge AI"
+}

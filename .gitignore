@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Models
+models/
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Whisper output
+projects/
+output/
+temp/
+cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Environment
+.env
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+credentials/google_service_account.json
